@@ -1,0 +1,375 @@
+frontend/
+│
+├── public/
+│   ├── index.html
+│   ├── favicon.ico
+│   └── robots.txt
+│
+├── src/
+│   │
+│   ├── assets/
+│   │   ├── images/
+│   │   │   ├── logo.png
+│   │   │   ├── avatar.png
+│   │   │   ├── barber.jpg
+│   │   │   ├── hero.jpg
+│   │   │   ├── success.svg
+│   │   │   └── failed.svg
+│   │   ├── fonts/
+│   │   │   └── poppins/
+│   │   └── icons/
+│   │       ├── google.svg
+│   │       ├── facebook.svg
+│   │       ├── instagram.svg
+│   │       └── qris.svg
+│   │
+│   ├── components/
+│   │   ├── ui/
+│   │   │   ├── Alert.tsx
+│   │   │   ├── Badge.tsx
+│   │   │   ├── Button.tsx
+│   │   │   ├── Card.tsx
+│   │   │   ├── Checkbox.tsx
+│   │   │   ├── DatePicker.tsx
+│   │   │   ├── Dropdown.tsx
+│   │   │   ├── Input.tsx
+│   │   │   ├── Loader.tsx
+│   │   │   ├── Modal.tsx
+│   │   │   ├── Pagination.tsx
+│   │   │   ├── Progress.tsx
+│   │   │   ├── Radio.tsx
+│   │   │   ├── Rating.tsx
+│   │   │   ├── Search.tsx
+│   │   │   ├── Select.tsx
+│   │   │   ├── Skeleton.tsx
+│   │   │   ├── Stepper.tsx
+│   │   │   ├── Switch.tsx
+│   │   │   ├── Table.tsx
+│   │   │   ├── Tabs.tsx
+│   │   │   ├── Textarea.tsx
+│   │   │   ├── TimePicker.tsx
+│   │   │   ├── Toast.tsx
+│   │   │   └── Tooltip.tsx
+│   │   │
+│   │   ├── layout/
+│   │   │   ├── Navbar.tsx
+│   │   │   ├── Sidebar.tsx
+│   │   │   └──Footer.tsx
+│   │   │
+│   │   ├── layout_Website/
+│   │   │   ├── DekstopMenu.tsx
+│   │   │   ├── TabletMenu.tsx
+│   │   │   └── MobileMenu.tsx
+│   │   │
+│   │   ├── auth/
+│   │   │   ├── LoginForm.tsx
+│   │   │   ├── RegisterForm.tsx
+│   │   │   ├── ForgotForm.tsx
+│   │   │   ├── ResetForm.tsx
+│   │   │   └── SocialBtn.tsx
+│   │   │
+│   │   ├── booking/
+│   │   │   ├── BookingForm.tsx
+│   │   │   ├── BookingCard.tsx
+│   │   │   ├── BookingDetail.tsx
+│   │   │   ├── BookingList.tsx
+│   │   │   ├── ServiceCard.tsx
+│   │   │   ├── BarberCard.tsx
+│   │   │   ├── SelectBarber.tsx
+│   │   │   ├── SelectService.tsx
+│   │   │   ├── SelectDate.tsx
+│   │   │   ├── SelectTime.tsx
+│   │   │   ├── ConfirmBooking.tsx
+│   │   │   ├── BookingSummary.tsx
+│   │   │   ├── Countdown.tsx
+│   │   │   └── EditBooking.tsx
+│   │   │
+│   │   ├── payment/
+│   │   │   ├── PaymentForm.tsx
+│   │   │   ├── PaymentCard.tsx
+│   │   │   ├── PaymentStatus.tsx
+│   │   │   ├── PaymentList.tsx
+│   │   │   ├── PaymentMethod.tsx
+│   │   │   ├── PaymentDetail.tsx
+│   │   │   ├── VoucherInput.tsx
+│   │   │   ├── Success.tsx
+│   │   │   ├── Failed.tsx
+│   │   │   ├── Invoice.tsx
+│   │   │   ├── PrintInvoice.tsx
+│   │   │   ├── methods/
+│   │   │   │   ├── QRIS.tsx
+│   │   │   │   ├── BankTransfer.tsx
+│   │   │   │   ├── EWallet.tsx
+│   │   │   │   ├── CreditCard.tsx
+│   │   │   │   └── Cash.tsx
+│   │   │   └── history/
+│   │   │       ├── PaymentHistory.tsx
+│   │   │       └── HistoryItem.tsx
+│   │   │
+│   │   ├── admin/
+│   │   │   ├── Stats.tsx
+│   │   │   ├── StatCard.tsx
+│   │   │   ├── ChartRevenue.tsx
+│   │   │   ├── ChartBooking.tsx
+│   │   │   ├── ChartCustomer.tsx
+│   │   │   ├── UserTable.tsx
+│   │   │   ├── BookingTable.tsx
+│   │   │   ├── PaymentTable.tsx
+│   │   │   ├── ServiceTable.tsx
+│   │   │   ├── BarberTable.tsx
+│   │   │   ├── VoucherTable.tsx
+│   │   │   ├── UserForm.tsx
+│   │   │   ├── ServiceForm.tsx
+│   │   │   ├── BarberForm.tsx
+│   │   │   ├── VoucherForm.tsx
+│   │   │   ├── SettingForm.tsx
+│   │   │   ├── AdminHeader.tsx
+│   │   │   ├── AdminSidebar.tsx
+│   │   │   ├── ExportData.tsx
+│   │   │   └── ImportData.tsx
+│   │   │
+│   │   ├── user/
+│   │   │   ├── UserMenu.tsx
+│   │   │   ├── UserProfile.tsx
+│   │   │   ├── UserAvatar.tsx
+│   │   │   ├── UserSetting.tsx
+│   │   │   ├── UserNotif.tsx
+│   │   │   ├── BookingCard.tsx
+│   │   │   ├── ReviewForm.tsx
+│   │   │   └── UserRating.tsx
+│   │   │
+│   │   ├── barber/
+│   │   │   ├── BarberCard.tsx
+│   │   │   ├── BarberDetail.tsx
+│   │   │   ├── BarberSchedule.tsx
+│   │   │   ├── BarberRating.tsx
+│   │   │   ├── BarberReview.tsx
+│   │   │   └── BarberPortfolio.tsx
+│   │   │
+│   │   ├── voucher/
+│   │   │   ├── VoucherCard.tsx
+│   │   │   ├── VoucherList.tsx
+│   │   │   ├── VoucherInput.tsx
+│   │   │   └── VoucherSummary.tsx
+│   │   │
+│   │   └── common/
+│   │       ├── PrivateRoute.tsx
+│   │       ├── AdminRoute.tsx
+│   │       ├── BarberRoute.tsx
+│   │       ├── GuestRoute.tsx
+│   │       ├── ScrollTop.tsx
+│   │       ├── ErrorBoundary.tsx
+│   │       ├── ConfirmDialog.tsx
+│   │       ├── Loading.tsx
+│   │       ├── Empty.tsx
+│   │       ├── SearchFilter.tsx
+│   │       ├── DateRange.tsx
+│   │       └── ExportBtn.tsx
+│   │
+│   ├── pages/
+│   │   ├── auth/
+│   │   │   ├── Login.tsx
+│   │   │   ├── Register.tsx
+│   │   │   ├── Forgot.tsx
+│   │   │   ├── Reset.tsx
+│   │   │   ├── Verify.tsx
+│   │   │   └── ChangePass.tsx
+│   │   │
+│   │   ├── user/
+│   │   │   ├── Dashboard.tsx
+│   │   │   ├── Booking.tsx
+│   │   │   ├── BookingDetail.tsx
+│   │   │   ├── EditBooking.tsx
+│   │   │   ├── CancelBooking.tsx
+│   │   │   ├── Payment.tsx
+│   │   │   ├── History.tsx
+│   │   │   ├── HistoryDetail.tsx
+│   │   │   ├── Profile.tsx
+│   │   │   ├── Settings.tsx
+│   │   │   ├── Notifications.tsx
+│   │   │   ├── Review.tsx
+│   │   │   ├── MyVouchers.tsx
+│   │   │   └── Help.tsx
+│   │   │
+│   │   ├── admin/
+│   │   │   ├── Dashboard.tsx
+│   │   │   ├── Users.tsx
+│   │   │   ├── UserDetail.tsx
+│   │   │   ├── Bookings.tsx
+│   │   │   ├── BookingDetail.tsx
+│   │   │   ├── Payments.tsx
+│   │   │   ├── Services.tsx
+│   │   │   ├── AddService.tsx
+│   │   │   ├── EditService.tsx
+│   │   │   ├── Barbers.tsx
+│   │   │   ├── AddBarber.tsx
+│   │   │   ├── EditBarber.tsx
+│   │   │   ├── Vouchers.tsx
+│   │   │   ├── AddVoucher.tsx
+│   │   │   ├── Reports.tsx
+│   │   │   ├── ReportBooking.tsx
+│   │   │   ├── ReportCustomer.tsx
+│   │   │   ├── Settings.tsx
+│   │   │   ├── GeneralSetting.tsx
+│   │   │   ├── PaymentSetting.tsx
+│   │   │   ├── NotifSetting.tsx
+│   │   │   └── Backup.tsx
+│   │   │
+│   │   ├── barber/
+│   │   │   ├── Dashboard.tsx
+│   │   │   ├── Schedule.tsx
+│   │   │   ├── MyBookings.tsx
+│   │   │   ├── BookingDetail.tsx
+│   │   │   ├── HistoryService.tsx
+│   │   │   ├── Earnings.tsx
+│   │   │   ├── Profile.tsx
+│   │   │   ├── SettingSchedule.tsx
+│   │   │   └── MyReviews.tsx
+│   │   │
+│   │   ├── payment/
+│   │   │   ├── Payment.tsx
+│   │   │   ├── Status.tsx
+│   │   │   ├── Success.tsx
+│   │   │   ├── Failed.tsx
+│   │   │   ├── InvoiceDetail.tsx
+│   │   │   └── Methods.tsx
+│   │   │
+│   │   ├── landing/
+│   │   │   ├── Home.tsx
+│   │   │   ├── Services.tsx
+│   │   │   ├── Barbers.tsx
+│   │   │   ├── Promo.tsx
+│   │   │   ├── Contact.tsx
+│   │   │   ├── About.tsx
+│   │   │   └── Articles.tsx
+│   │   │
+│   │   └── NotFound.tsx
+│   │
+│   ├── api/
+│   │   ├── axios.ts
+│   │   ├── client.ts
+│   │   ├── auth.ts
+│   │   ├── booking.ts
+│   │   ├── payment.ts
+│   │   ├── admin.ts
+│   │   ├── user.ts
+│   │   ├── barber.ts
+│   │   ├── service.ts
+│   │   ├── voucher.ts
+│   │   ├── dashboard.ts
+│   │   ├── report.ts
+│   │   ├── notif.ts
+│   │   ├── upload.ts
+│   │   └── setting.ts
+│   │
+│   ├── hooks/
+│   │   ├── useAuth.ts
+│   │   ├── useBooking.ts
+│   │   ├── usePayment.ts
+│   │   ├── useAdmin.ts
+│   │   ├── useBarber.ts
+│   │   ├── useVoucher.ts
+│   │   ├── useNotif.ts
+│   │   ├── useStorage.ts
+│   │   ├── useDebounce.ts
+│   │   ├── useMedia.ts
+│   │   ├── useOutside.ts
+│   │   ├── useCountdown.ts
+│   │   ├── useSocket.ts
+│   │   ├── useExport.ts
+│   │   └── useChart.ts
+│   │
+│   ├── context/
+│   │   ├── AuthContext.tsx
+│   │   ├── BookingContext.tsx
+│   │   ├── PaymentContext.tsx
+│   │   ├── AdminContext.tsx
+│   │   ├── BarberContext.tsx
+│   │   ├── VoucherContext.tsx
+│   │   ├── NotifContext.tsx
+│   │   ├── ThemeContext.tsx
+│   │   └── AppContext.tsx
+│   │
+│   ├── types/
+│   │   ├── auth.ts
+│   │   ├── booking.ts
+│   │   ├── payment.ts
+│   │   ├── admin.ts
+│   │   ├── user.ts
+│   │   ├── barber.ts
+│   │   ├── service.ts
+│   │   ├── voucher.ts
+│   │   ├── notif.ts
+│   │   ├── report.ts
+│   │   ├── chart.ts
+│   │   └── api.ts
+│   │
+│   ├── utils/
+│   │   ├── validate.ts
+│   │   ├── format.ts
+│   │   ├── date.ts
+│   │   ├── currency.ts
+│   │   ├── error.ts
+│   │   ├── token.ts
+│   │   ├── storage.ts
+│   │   ├── encrypt.ts
+│   │   ├── export.ts
+│   │   └── notif.ts
+│   │
+│   ├── lib/
+│   │   ├── axios.ts
+│   │   ├── socket.ts
+│   │   ├── midtrans.ts
+│   │   ├── pusher.ts
+│   │   ├── chart.ts
+│   │   └── pdf.ts
+│   │
+│   ├── services/
+│   │   ├── auth.service.ts
+│   │   ├── booking.service.ts
+│   │   ├── payment.service.ts
+│   │   ├── admin.service.ts
+│   │   ├── barber.service.ts
+│   │   ├── notif.service.ts
+│   │   ├── export.service.ts
+│   │   ├── pdf.service.ts
+│   │   └── socket.service.ts
+│   │
+│   ├── constants/
+│   │   ├── routes.ts
+│   │   ├── config.ts
+│   │   ├── menu.ts
+│   │   ├── roles.ts
+│   │   ├── payment.ts
+│   │   ├── status.ts
+│   │   └── messages.ts
+│   │
+│   ├── styles/
+│   │   ├── globals.css
+│   │   ├── tailwind.css
+│   │   ├── theme.css
+│   │   └── animation.css
+│   │
+│   ├── router/
+│   │   ├── index.tsx
+│   │   ├── routes.ts
+│   │   ├── Private.tsx
+│   │   ├── Admin.tsx
+│   │   ├── Barber.tsx
+│   │   └── Guest.tsx
+│   │
+│   ├── App.tsx
+│   ├── main.tsx
+│   └── vite-env.d.ts
+│
+├── .env
+├── .env.example
+├── .gitignore
+├── index.html
+├── package.json
+├── pnpm-lock.yaml
+├── tsconfig.json
+├── tsconfig.node.json
+├── tailwind.config.js
+├── postcss.config.js
+└── vite.config.ts
